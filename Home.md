@@ -11,6 +11,7 @@
 | See what appears in Home Assistant | [ha-entities.md](ha-entities) |
 | Use it with no Home Assistant or network | [standalone.md](standalone) |
 | Add a control dashboard to Home Assistant | [dashboard.md](dashboard) |
+| Control it with an HTTP API through Home Assistant | [api.md](api) |
 | Validate the config and check it works | [validate-and-verify.md](validate-and-verify) |
 | Fix a problem | [troubleshooting.md](troubleshooting) |
 | Check hardware status and gotchas | [hardware-notes.md](hardware-notes) |
