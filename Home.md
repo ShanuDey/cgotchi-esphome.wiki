@@ -9,6 +9,7 @@
 | Show a live image from a URL | [display-frame.md](display-frame) |
 | Show a web page or HA dashboard | [webview.md](webview) |
 | See what appears in Home Assistant | [ha-entities.md](ha-entities) |
+| Use it with no Home Assistant or network | [standalone.md](standalone) |
 | Add a control dashboard to Home Assistant | [dashboard.md](dashboard) |
 | Validate the config and check it works | [validate-and-verify.md](validate-and-verify) |
 | Fix a problem | [troubleshooting.md](troubleshooting) |
